@@ -1,7 +1,7 @@
 ## Hi there 👋
 <!-- Playful Animated Header -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=6000&pause=1477&color=F7AA00&center=true&width=600&lines=BRB%2C+prentending+to+have+my+life+together.;It+worked+on+my+machine+%C2%AF%5C_%28%E3%83%84%29_%2F%C2%AF;404%3A+Sleep+not+found.)](https://git.io/typing-svg)
-### Character Bio
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=6000&pause=1477&color=F7AA00&center=true&width=1000&center=true&vCenter=true&size=30&lines=BRB!!!%2C+prentending+to+have+my+life+together.;It+worked+on+my+machine+%C2%AF%5C_%28%E3%83%84%29_%2F%C2%AF;404%3A+Sleep+not+found.)](https://git.io/typing-svg)
+### About Me
 I'm **Banini Augustine Mawuli Davordzie**, a Full-stack software engineer and a student at the University of Ghana. 
 
 Hi, I’m passionate about building and deploying reliable software across **web and mobile platforms, backend systems, databases, and cloud infrastructure**. 
